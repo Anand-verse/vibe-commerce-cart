@@ -1,4 +1,4 @@
-// File: frontend/src/components/ReceiptModal.jsx
+
 
 import React from 'react';
 import './ReceiptModal.css'; 
