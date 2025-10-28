@@ -1,22 +1,22 @@
-// File: frontend/src/components/CheckoutForm.jsx
+
 
 import React, { useState } from 'react';
-import './CheckoutForm.css'; // We'll create this next
+import './CheckoutForm.css';
 
-// Receives props from the Cart component
+
 function CheckoutForm({ onCheckout, isDisabled }) {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
 
   const handleSubmit = (e) => {
-    e.preventDefault(); // Prevent default form submission (page reload)
+    e.preventDefault();
     if (!name || !email) {
       alert('Please fill in both name and email.');
       return;
     }
-    // Call the onCheckout function passed from App.jsx
+    
     onCheckout({ name, email });
-    // Clear the form
+    
     setName('');
     setEmail('');
   };
