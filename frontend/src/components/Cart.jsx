@@ -1,4 +1,4 @@
-// File: frontend/src/components/Cart.jsx
+
 
 import React from 'react';
 import './Cart.css';
